@@ -1,0 +1,12 @@
+<div id="nav-bar">
+    <div id="nav-bar-content">
+        <div class="nav-bar-items" id="nav-bar-left">about</div>
+        <div *ngIf="!isLoggedIn()" (click)="getAuth()" class="nav-bar-items" id="right-login">login</div>
+        <div *ngIf="isLoggedIn() && hasProfile" class="nav-bar-items">{{getUserName()}}</div>
+        <div *ngIf="isLoggedIn()" (click)="clickLogOut()" class="nav-bar-items" id="right-logout">logout</div>
+    </div>
+</div>
+
+<router-outlet />
+
+<app-profile [show]="isLoggedIn() && !hasProfile" ></app-profile>

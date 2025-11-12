@@ -1,0 +1,11 @@
+<p>Reply</p>
+<div id="reply-box" *ngFor="let comment of comments">
+    <p>{{comment.userName}}</p>
+    <p>{{comment.comment}}</p>
+</div>
+<div id="reply-action-bar">
+    <button mat-flat-button color="warn" (click)="sendComment(commentInput)">
+        <mat-icon>send</mat-icon>
+    </button>
+    <input placeholder="Comment..." #commentInput>
+</div>

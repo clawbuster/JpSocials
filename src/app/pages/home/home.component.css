@@ -1,0 +1,47 @@
+#home-main{
+    width: 100%;
+    height: 100%;
+}
+
+#home-content{
+    width: 100%;
+    height: 100%;
+    background-image: url("src/assets/bg.jpg");
+    background-position: center;
+    background-size: cover;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100%;
+    min-height: 800px;
+}
+
+#left-main{
+    display:flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+#left-content{
+    padding: .5em;
+    text-align: right;
+    size: 60%;
+    
+}
+
+#left-content h1{
+    font-size: 4em;
+
+}
+
+#left-content p{
+    font-size: 3em;
+    color: #ffffff;
+}
+
+#left-content button{
+    background-color: rgb(183, 71, 11);
+    font-size: 1.7em;
+    
+    padding: 1.3em 1em;
+}

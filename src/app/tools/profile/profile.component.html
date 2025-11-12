@@ -1,0 +1,7 @@
+<div id="prof-head" [ngClass]="{'active':show, 'idle':!show}">
+    <div id="prof-content">
+        <input #uname type="text" placeholder="username">
+        <textarea #desc placeholder="description"></textarea>
+        <button mat-flat-button (click)="create(uname, desc)">create</button>
+    </div>
+</div>

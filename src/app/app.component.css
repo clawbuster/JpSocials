@@ -1,0 +1,60 @@
+/* Style for the entire nav bar */
+#nav-bar {
+    /* background-color: #333; */
+    color: white;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  /* Content within the nav bar */
+  #nav-bar-content {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+  
+  /* Style for nav items */
+  .nav-bar-items {
+    padding: 25px;
+    cursor: pointer;
+  }
+  
+  /* Left-aligned item */
+  #nav-bar-left {
+    margin-right: auto;
+  }
+  
+  /* Right-aligned items (login, username, logout) */
+  #right-login,
+  #right-logout {
+    margin-left: 10px;
+  }
+
+  #right-logout{
+    margin-right: 4em;
+  }
+  
+  /* Add hover effect */
+  .nav-bar-items:hover {
+    background-color: #a30a0a;
+    border-radius: 5px;
+  }
+  
+  /* Additional styling for responsiveness */
+  @media (max-width: 768px) {
+    #nav-bar-content {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  
+    .nav-bar-items {
+      margin: 5px 0;
+    }
+  }
+  

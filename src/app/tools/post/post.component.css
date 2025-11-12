@@ -1,0 +1,14 @@
+.action-items{
+    margin-left: 0.5em;
+    cursor: pointer;
+}
+
+/* Add this to post.component.css */
+.favorite-active {
+    color: rgb(255, 0, 43);
+}
+
+
+mat-card{
+    margin-top: 3em;
+}

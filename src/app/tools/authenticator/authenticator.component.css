@@ -1,0 +1,27 @@
+#auth-main button{
+    background-color: rgb(227, 79, 24);
+    border-radius: 1em;
+    margin: 1em;
+}
+
+#auth-main input{
+    border-radius: 0.5em;
+    padding: 1em;
+    width: 12rem;
+    margin-right: 8px;
+    height: auto;
+}
+
+#auth-content{
+    font-size: 4rem;
+    font-weight: 900;
+}
+
+#states button{
+    background-color: rgb(142, 214, 204);
+    color:rgb(0, 0, 0)
+}
+
+#states button :hover {
+    background-color: rgb(164, 67, 10);
+}

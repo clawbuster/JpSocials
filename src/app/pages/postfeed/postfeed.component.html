@@ -1,0 +1,9 @@
+<div id="main">
+    
+    <div id="post-feed">
+        <app-post *ngFor="let postData of PostsArr" [postData]="postData"></app-post>
+    </div>
+    <div>
+        <button (click)="addPost()" mat-fab ><mat-icon>add</mat-icon></button>
+    </div>
+</div>

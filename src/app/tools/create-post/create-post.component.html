@@ -1,0 +1,21 @@
+<mat-card>
+    <mat-card-header>
+        <mat-card-title>Create your post</mat-card-title>
+    </mat-card-header>
+    <div>
+        <textarea #content placeholder="type your thoughts..."></textarea>
+    </div>
+    <div *ngIf="selectedFile" id="post-preview">
+        <img id="post-preview-image" alt="">
+    </div>
+    <mat-card-actions align="end">
+        <button mat-button>
+            <label for="photo" style="cursor: pointer;">
+                <input type="file" id="photo" #selected (change)="photoSelected(selected)" accept="image/*" style="display: none;">
+                <mat-icon>insert_photo</mat-icon>
+            </label>
+        </button>
+        
+        <button mat-flat-button (click)="createPost(content)">Post</button>
+    </mat-card-actions>
+</mat-card>
